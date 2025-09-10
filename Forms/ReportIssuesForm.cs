@@ -91,6 +91,14 @@ namespace MunicipalServicesApp
             }
         }
 
+        private void btnFeedback_Click(object sender, EventArgs e)
+        {
+            using (var dlg = new FeedbackForm())
+            {
+                dlg.ShowDialog(this);
+            }
+        }
+
 
         private void btnBack_Click(object sender, EventArgs e)
         {

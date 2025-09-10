@@ -27,6 +27,8 @@ namespace MunicipalServicesApp
         private Button btnBack;
         private OpenFileDialog openFileDialog1;
         private System.Windows.Forms.Button btnViewIssues;
+        private System.Windows.Forms.Button btnFeedback;
+
 
         /// <summary>
         /// Clean up any resources being used.
@@ -200,6 +202,19 @@ namespace MunicipalServicesApp
             this.btnViewIssues.UseVisualStyleBackColor = true;
             this.btnViewIssues.Click += new System.EventHandler(this.btnViewIssues_Click);
             this.Controls.Add(this.btnViewIssues);
+
+            // btnFeedback
+            this.btnFeedback = new System.Windows.Forms.Button();
+            this.btnFeedback.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnFeedback.Location = new System.Drawing.Point(340, 410);
+            this.btnFeedback.Name = "btnFeedback";
+            this.btnFeedback.Size = new System.Drawing.Size(140, 36);
+            this.btnFeedback.TabIndex = 10;
+            this.btnFeedback.Text = "Feedback";
+            this.btnFeedback.UseVisualStyleBackColor = true;
+            this.btnFeedback.Click += new System.EventHandler(this.btnFeedback_Click);
+            this.Controls.Add(this.btnFeedback);
+
 
 
             // 

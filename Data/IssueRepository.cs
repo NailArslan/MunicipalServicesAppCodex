@@ -4,10 +4,18 @@ using MunicipalServicesApp.Models;
 
 namespace MunicipalServicesApp.Data
 {
-    // In-memory storage for Part 1 (rubric: use a List to store issues)
     public static class IssueRepository
     {
         private static readonly List<Issue> _issues = new List<Issue>();
+        private static readonly Random _rand = new Random();
+
+        private static readonly string[] _statuses = new[]
+        {
+            "Seen",
+            "Working on it",
+            "Team Dispatched",
+            "Resolved"
+        };
 
         public static IReadOnlyList<Issue> All => _issues.AsReadOnly();
 
@@ -20,11 +28,11 @@ namespace MunicipalServicesApp.Data
                 Category = category?.Trim(),
                 Description = description?.Trim(),
                 AttachmentPath = attachmentPath,
-                CreatedAt = DateTime.Now
+                CreatedAt = DateTime.Now,
+                Status = _statuses[_rand.Next(_statuses.Length)] // <-- Random status
             };
             _issues.Add(issue);
             return issue;
         }
     }
 }
-

@@ -15,7 +15,6 @@ namespace MunicipalServicesApp
 
         private void LoadGrid()
         {
-            // Project to a display-friendly anonymous type
             var data = IssueRepository.All
                 .Select(i => new
                 {
@@ -24,12 +23,14 @@ namespace MunicipalServicesApp
                     i.Category,
                     i.Description,
                     Attachment = string.IsNullOrEmpty(i.AttachmentPath) ? "(none)" : i.AttachmentPath,
+                    i.Status,   // <-- show status
                     CreatedAt = i.CreatedAt.ToString("yyyy-MM-dd HH:mm")
                 })
                 .ToList();
 
             dgvIssues.DataSource = data;
         }
+
 
         private void btnClose_Click(object sender, EventArgs e)
         {

@@ -1,0 +1,212 @@
+[
+  {
+    "Title": "Road Repairs in Ward 4",
+    "Category": "Roads",
+    "Date": "2025-10-05",
+    "Priority": "Low",
+    "Description": "Pothole repairs scheduled in Ward 4 main road."
+  },
+  {
+    "Title": "Community Clean-Up Drive",
+    "Category": "Sanitation",
+    "Date": "2025-10-07",
+    "Priority": "Medium",
+    "Description": "Join us for a clean-up drive in central park."
+  },
+  {
+    "Title": "Scheduled Power Maintenance",
+    "Category": "Electricity",
+    "Date": "2025-10-09",
+    "Priority": "High",
+    "Description": "Routine maintenance work by city electricity board."
+  },
+  {
+    "Title": "Water Pipeline Upgrade",
+    "Category": "Water & Utilities",
+    "Date": "2025-10-11",
+    "Priority": "High",
+    "Description": "Replacement of aging water pipelines in Ward 2."
+  },
+  {
+    "Title": "Recycling Awareness Workshop",
+    "Category": "Sanitation",
+    "Date": "2025-10-12",
+    "Priority": "Low",
+    "Description": "Free workshop on effective recycling practices."
+  },
+  {
+    "Title": "Traffic Signal Upgrade",
+    "Category": "Roads",
+    "Date": "2025-10-13",
+    "Priority": "Medium",
+    "Description": "New smart traffic signals installed at Main Square."
+  },
+  {
+    "Title": "Community Tree Plantation",
+    "Category": "Environment",
+    "Date": "2025-10-15",
+    "Priority": "Low",
+    "Description": "Residents are invited to plant trees in Green Park."
+  },
+  {
+    "Title": "Public Health Camp",
+    "Category": "Health",
+    "Date": "2025-10-16",
+    "Priority": "Medium",
+    "Description": "Free health checkups organized by city health department."
+  },
+  {
+    "Title": "New Library Inauguration",
+    "Category": "Community",
+    "Date": "2025-10-18",
+    "Priority": "Low",
+    "Description": "Opening of the new community library in Ward 5."
+  },
+  {
+    "Title": "Garbage Collection Delay Notice",
+    "Category": "Sanitation",
+    "Date": "2025-10-19",
+    "Priority": "High",
+    "Description": "Collection delayed by one day due to public holiday."
+  },
+  {
+    "Title": "Bridge Safety Inspection",
+    "Category": "Roads",
+    "Date": "2025-10-21",
+    "Priority": "High",
+    "Description": "Routine safety inspection of the central bridge."
+  },
+  {
+    "Title": "Blood Donation Drive",
+    "Category": "Health",
+    "Date": "2025-10-23",
+    "Priority": "Medium",
+    "Description": "Volunteers invited to donate blood at community center."
+  },
+  {
+    "Title": "Park Lighting Upgrade",
+    "Category": "Community",
+    "Date": "2025-10-24",
+    "Priority": "Low",
+    "Description": "Installation of LED lights in Sunshine Park."
+  },
+  {
+    "Title": "Flood Safety Drill",
+    "Category": "Emergency Services",
+    "Date": "2025-10-26",
+    "Priority": "High",
+    "Description": "Mock flood evacuation drill in riverside areas."
+  },
+  {
+    "Title": "Vaccination Drive",
+    "Category": "Health",
+    "Date": "2025-10-27",
+    "Priority": "High",
+    "Description": "Free vaccinations available at local clinics."
+  },
+  {
+    "Title": "Street Art Festival",
+    "Category": "Community",
+    "Date": "2025-10-29",
+    "Priority": "Low",
+    "Description": "Annual street art and cultural performances downtown."
+  },
+  {
+    "Title": "Fire Hydrant Testing",
+    "Category": "Emergency Services",
+    "Date": "2025-11-01",
+    "Priority": "Medium",
+    "Description": "Testing of hydrants across Wards 1–3 for fire safety."
+  },
+  {
+    "Title": "Local Job Fair",
+    "Category": "Community",
+    "Date": "2025-11-02",
+    "Priority": "Medium",
+    "Description": "Job fair with participation of 50+ companies."
+  },
+  {
+    "Title": "Street Light Repairs",
+    "Category": "Electricity",
+    "Date": "2025-11-04",
+    "Priority": "Medium",
+    "Description": "Repairs of malfunctioning street lights on Oak Street."
+  },
+  {
+    "Title": "Road Resurfacing Project",
+    "Category": "Roads",
+    "Date": "2025-11-06",
+    "Priority": "High",
+    "Description": "Resurfacing of the main highway from North to East."
+  },
+  {
+    "Title": "Drainage Cleaning Operation",
+    "Category": "Sanitation",
+    "Date": "2025-11-08",
+    "Priority": "Medium",
+    "Description": "Annual pre-monsoon drainage cleanup in Ward 7."
+  },
+  {
+    "Title": "Tree Trimming Work",
+    "Category": "Environment",
+    "Date": "2025-11-09",
+    "Priority": "Low",
+    "Description": "Trimming of trees close to power lines in Ward 9."
+  },
+  {
+    "Title": "Sports Complex Renovation",
+    "Category": "Community",
+    "Date": "2025-11-11",
+    "Priority": "Medium",
+    "Description": "Renovation and modernization of the local sports complex."
+  },
+  {
+    "Title": "Power Outage Alert",
+    "Category": "Electricity",
+    "Date": "2025-11-12",
+    "Priority": "High",
+    "Description": "Unscheduled outage due to transformer failure."
+  },
+  {
+    "Title": "Public Transport Expansion",
+    "Category": "Community",
+    "Date": "2025-11-14",
+    "Priority": "Medium",
+    "Description": "New bus routes added connecting Ward 6 and downtown."
+  },
+  {
+    "Title": "Earthquake Preparedness Seminar",
+    "Category": "Emergency Services",
+    "Date": "2025-11-15",
+    "Priority": "Medium",
+    "Description": "Seminar on earthquake preparedness and response."
+  },
+  {
+    "Title": "Ward 8 Water Supply Check",
+    "Category": "Water & Utilities",
+    "Date": "2025-11-17",
+    "Priority": "High",
+    "Description": "Inspection of water supply pipelines in Ward 8."
+  },
+  {
+    "Title": "Community Film Night",
+    "Category": "Community",
+    "Date": "2025-11-18",
+    "Priority": "Low",
+    "Description": "Free outdoor film screening at Central Park."
+  },
+  {
+    "Title": "Roadside Tree Planting",
+    "Category": "Environment",
+    "Date": "2025-11-20",
+    "Priority": "Low",
+    "Description": "Planting of trees along the highway for air quality."
+  },
+  {
+    "Title": "Fire Safety Awareness Week",
+    "Category": "Emergency Services",
+    "Date": "2025-11-22",
+    "Priority": "High",
+    "Description": "City-wide fire safety awareness activities."
+  }
+]
